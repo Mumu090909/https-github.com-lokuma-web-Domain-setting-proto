@@ -1,0 +1,5 @@
+{
+  "name": "Domain Settings Prototype",
+  "description": "A prototype for a domain settings page with custom domain configuration flow.",
+  "requestFramePermissions": []
+}
